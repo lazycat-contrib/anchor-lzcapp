@@ -9,8 +9,8 @@ application:
 services:
   anchor:
     # ghcr.io/zhfahim/anchor:0.3.1
-    # upstream: ghcr.io/zhfahim/anchor:0.18.1
-    image: registry.lazycat.cloud/czyt/zhfahim/anchor:b3d1921635761444
+    # upstream: ghcr.io/zhfahim/anchor:0.19.0
+    image: registry.lazycat.cloud/czyt/zhfahim/anchor:f5de3133da6b14e9
     binds:
       - /lzcapp/var/data:/data
     cpu_shares: 512
